@@ -1,0 +1,135 @@
+html {
+    width: 100vw;
+    height: 100vh;
+    margin: none;
+}
+
+#grid {
+    display: grid;
+    width: 100%;
+    margin: none;
+    grid-template-areas: 
+        "header"
+        "image"
+        "buttons";
+}
+
+#header {
+    grid-area: header;
+}
+
+h1 {
+    font-family: sans-serif;
+    color: limegreen;
+    text-align: center;
+    font-size: 3vw;
+}
+
+#image {
+    grid-area: image;
+    width: 100%;
+    height: auto;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+#zanka {
+    width: 40vw;
+    height: auto;
+    z-index: -1;
+    position: absolute;
+}
+
+#green {
+    width: 40vw;
+    height: auto;
+    padding-left: .3vw;
+    z-index: 1;
+    opacity: 0;
+}
+
+#supergreen {
+    width: 40vw;
+    height: auto;
+    z-index: 2;
+    position: absolute;
+    opacity: 0;
+}
+
+#buttons {
+    grid-area: buttons;
+    display: flex;
+    justify-content: space-between;
+    width: 40vw;
+    height: 10vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button {
+    width: 8vw;
+    height: 6vh;
+    margin: auto;
+    font-size: 1vw;
+}
+
+a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: limegreen;
+    border: 1px solid black;
+    width: 8vw;
+    height: 6vh;
+    margin: auto;
+    font-size: 1vw;
+    text-align: center;
+    color: black;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+h2 {
+    font-family: sans-serif;
+    color: limegreen;
+    text-align: center;
+    font-size: 10vw; 
+}
+
+@media only screen and (max-width: 600px) {
+    h1 {
+        font-size: 7vw;
+    }
+    
+    #zanka, #green, #supergreen {
+        width: 90vw;
+        height: auto;
+    }
+    
+    #green {
+        padding-left: .5vw;
+    }
+    
+    #buttons {
+        width: 100%;
+        height: auto;
+        padding-top: 2vh;
+    }
+    
+    button {
+        width: 20vw;
+        height: 10vh; 
+        font-size: 3vw;
+        margin: auto;
+    }
+    
+    a {
+        width: 20vw;
+        height: 10vh; 
+        font-size: 3vw;
+        margin: auto;
+    }
+}
+
+
